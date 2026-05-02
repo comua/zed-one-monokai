@@ -131,6 +131,11 @@
             "font_style": null,
             "font_weight": null
           },
+          "constant.builtin": {
+            "color": "#d19a66",
+            "font_style": "italic",
+            "font_weight": null
+          },
           "constructor": {
             "color": "#e06c75",
             "font_style": null,
@@ -238,6 +243,11 @@
           },
           "type": {
             "color": "#61afef",
+            "font_style": null,
+            "font_weight": null
+          },
+          "type.unit": {
+            "color": "#e06c75",
             "font_style": null,
             "font_weight": null
           },
