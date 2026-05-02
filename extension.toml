@@ -1,7 +1,7 @@
 id = "one-monokai"
 name = "One Monokai"
 description = "A faithful port of azemoh's VS Code One Monokai theme to Zed."
-version = "0.1.0"
+version = "0.1.1"
 schema_version = 1
 authors = ["comua <4425294+comua@users.noreply.github.com>"]
 repository = "https://github.com/comua/zed-one-monokai"
